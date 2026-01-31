@@ -1,0 +1,37 @@
+{
+  "name": "Example Web App Test Suite",
+  "description": "Sample browser tests for Claude Code",
+  "tests": [
+    {
+      "name": "Page loads successfully",
+      "prompt": "Open {url} and verify the page loads without errors",
+      "critical": true,
+      "timeout": 30
+    },
+    {
+      "name": "No JavaScript errors",
+      "prompt": "Check the browser console on {url} for any JavaScript errors",
+      "expect": "no error"
+    },
+    {
+      "name": "Navigation menu works",
+      "prompt": "On {url}, click on the navigation menu items and verify they work",
+      "timeout": 45
+    },
+    {
+      "name": "Form validation",
+      "prompt": "Find any forms on {url} and test that validation messages appear for empty required fields",
+      "timeout": 60
+    },
+    {
+      "name": "Responsive design",
+      "prompt": "Resize the browser window to mobile size (375px width) and check if {url} displays correctly",
+      "timeout": 30
+    },
+    {
+      "name": "Performance check",
+      "prompt": "Measure the page load time for {url} and report if it's under 3 seconds",
+      "expect": "under"
+    }
+  ]
+}
